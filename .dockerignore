@@ -1,6 +1,0 @@
-.git
-*.ipynb
-*.csv
-train.py
-README.md
-__pycache__
